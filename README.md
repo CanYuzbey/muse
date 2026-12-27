@@ -8,9 +8,9 @@ A musical instrument that runs in the browser, made for people without musical t
 
 You play by pressing on the surface and moving. Height sets the pitch, speed sets the loudness, and moving sideways changes the brightness of the sound.
 
-The instrument can pull your pitch towards certain places, drawn as bands on the surface. These places are calculated from the timbre: they are the intervals where it is less dissonant. You decide how strong the pull is, from off to full. The thin line shows your hand and the thick line shows the sound, so you can see how much the instrument is helping.
+The instrument can pull your pitch towards certain places, drawn as folds of mist on the surface. These places are calculated from the timbre: they are the intervals where it is less dissonant. You decide how strong the pull is, from off to full. The thin line shows your hand and the thick line shows the sound, so you can see how much the instrument is helping.
 
-There are three "worlds", each with its own timbre and its own set of bands.
+There are three "worlds", each with its own timbre and its own pattern of mist.
 
 ## Play
 
@@ -30,13 +30,13 @@ There are three "worlds", each with its own timbre and its own set of bands.
 
 Keys follow the QWERTY positions and work while the playing surface has focus; click it once if they do not respond.
 
-The bar below the surface has the same pull controls, along with the worlds and layers. **Freeze** fixes a layer as it sounds now. **Retake** records a layer again and keeps the old version as a variation. **Sequence** plays the variations in turn. **Play an example** listens to up to 10 seconds of free playing and adapts the bands to it. **Export** saves the loop as a WAV file, and **Save image** saves the surface as a PNG.
+The pitch pull stands beside the surface and the timing pull lies under it; click or drag them. Layers and worlds are in the row below, and the other actions are under **More**. **Freeze** fixes a layer as it sounds now. **Retake** records a layer again and keeps the old version as a variation. **Sequence** plays the variations in turn. **Play an example** listens to up to 10 seconds of free playing and adapts the mist to it. **Export** saves the loop as a WAV file, and **Save image** saves the surface as a PNG.
 
 Your music stays in the open page and is not uploaded. Export it before you close or reload the page.
 
 ## Technology
 
-TypeScript, built with Vite, with no runtime libraries. Sound is additive synthesis in an AudioWorklet (Web Audio API), and the surface is drawn on a 2D canvas. The app has been checked in a Chromium-based desktop browser.
+TypeScript, built with Vite, with no runtime libraries. Sound is additive synthesis in an AudioWorklet (Web Audio API), and the surface is drawn on a 2D canvas over a WebGL ground. The typeface is Instrument Sans (SIL Open Font License 1.1, included). The app has been checked in a Chromium-based desktop browser.
 
 This repository holds the published build, so the files in `assets/` are compiled and minified.
 
