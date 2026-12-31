@@ -4,15 +4,65 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>muse</title>
-    <script type="module" crossorigin src="./assets/index-BCk6iZ-g.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C8Ra-ecN.css">
+    <script type="module" crossorigin src="./assets/index-B5soUNgc.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/mist-DKYBPh8V.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DCa4pqPi.css">
   </head>
   <body>
     <canvas id="ground" aria-hidden="true"></canvas>
-    <main id="stage">
-      <canvas id="surface" tabindex="0" aria-label="Play surface"></canvas>
-      <p id="hint" role="status"></p>
+    <main>
+      <canvas id="surface" tabindex="0" role="application" aria-label="Your tune. With chords: N and B choose the next chord and the one before, 0 all of them, the arrow keys pull, Enter keeps."></canvas>
+      <div id="words" role="status"><h1 id="say"></h1><p id="more"></p></div>
+      <ol id="steps" aria-label="Steps">
+        <li id="step-draw">Draw</li>
+        <li id="step-mend">Mend</li>
+        <li id="step-chords">Chords</li>
+      </ol>
+      <p id="told" class="hear" role="status"></p>
     </main>
-    <div id="bar" role="group" aria-label="Controls"></div>
+    <div id="panel" hidden>
+      <form id="naming">
+        <label for="name">Name this world</label>
+        <input id="name" maxlength="40" autocomplete="off" required />
+        <button class="word main">Keep it</button>
+        <p id="named" role="status"></p>
+      </form>
+      <div id="list" role="group" aria-label="Worlds"></div>
+    </div>
+    <div id="bar" role="group" aria-label="Controls">
+      <div class="group">
+        <button class="word" id="demo">Show me how</button>
+        <button class="word" id="listen">Listen<span class="key">Space</span></button>
+        <button class="word" id="undo">Undo</button>
+        <button class="word" id="clear">Clear</button>
+        <button class="word" id="long">Longer</button>
+      </div>
+      <div class="group" id="sounds" role="group" aria-label="Sound">
+        <span class="caption">Sound</span>
+        <button class="word" id="bowl">Bowl</button>
+        <button class="word" id="wide">Wide</button>
+        <button class="word" id="gong">Gong</button>
+      </div>
+      <div class="group" id="mending" role="group" aria-label="How much is mended">
+        <button class="word" id="hand">My hand</button>
+        <input id="amount" type="range" min="0" max="100" value="100" aria-label="From my hand to mended" />
+        <button class="word" id="mended">Mended</button>
+      </div>
+      <div class="group" id="balancing" role="group" aria-label="How loud">
+        <span class="caption">Tune</span>
+        <input id="balance" type="range" min="0" max="100" value="50" aria-label="From the tune alone to the chords alone" />
+        <span class="caption">Chords</span>
+      </div>
+      <div class="group end">
+        <button class="word" id="worlds" aria-expanded="false" aria-controls="panel">Worlds</button>
+        <button class="word" id="redraw">Back to drawing</button>
+        <button class="word" id="back">Back to the tune</button>
+        <button class="word" id="file">Save sound</button>
+        <button class="word" id="keep" aria-expanded="false" aria-controls="panel">Keep this world</button>
+        <button class="word main" id="next">Next tune</button>
+        <button class="word main" id="done">Done</button>
+        <button class="word main" id="mine">That’s my tune</button>
+      </div>
+    </div>
   </body>
 </html>
