@@ -4,9 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>muse</title>
-    <script type="module" crossorigin src="./assets/index-B5soUNgc.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/mist-DKYBPh8V.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-DCa4pqPi.css">
+    <script type="module" crossorigin src="./assets/index-Citk5RzR.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/mist-DKenl7EP.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BoPFvxyr.css">
   </head>
   <body>
     <canvas id="ground" aria-hidden="true"></canvas>
@@ -45,8 +45,16 @@
       </div>
       <div class="group" id="mending" role="group" aria-label="How much is mended">
         <button class="word" id="hand">My hand</button>
-        <input id="amount" type="range" min="0" max="100" value="100" aria-label="From my hand to mended" />
         <button class="word" id="mended">Mended</button>
+        <span class="pair">
+          <label class="caption" for="amount">Pitch</label>
+          <input id="amount" type="range" min="0" max="100" value="100" aria-label="Pitch, from my hand to mended" />
+        </span>
+        <span class="pair">
+          <label class="caption" for="steady">Rhythm</label>
+          <input id="steady" type="range" min="0" max="100" value="100" aria-label="Rhythm, from my hand to mended" />
+        </span>
+        <button class="word" id="rhythm">Another rhythm</button>
       </div>
       <div class="group" id="balancing" role="group" aria-label="How loud">
         <span class="caption">Tune</span>
